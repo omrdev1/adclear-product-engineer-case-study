@@ -1294,15 +1294,15 @@ button {
   }
 
   .dock-container {
-    bottom: 12px;
+    bottom: 58px;
   }
 
   .comments-drawer {
     top: auto;
     left: 10px;
     right: 10px;
-    bottom: 68px;
+    bottom: 112px;
     width: auto;
-    height: min(56dvh, 420px);
+    height: min(52dvh, 400px);
   }
 }
