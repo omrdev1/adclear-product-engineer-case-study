@@ -4,6 +4,7 @@ This repository contains my submission for both parts of the Adclear Product Eng
 
 - **Part A (Product Thinking):** See [RESPONSE.md](./RESPONSE.md) for discovery questions, a 1-week customer-unavailable investigation plan, and a developer-ready v1 ticket for the AI-finding compliance submission gate.
 - **Part B (React Image Commenting):** An interactive financial-promotion review canvas built with Next.js 16, React 19, TypeScript, and Liveblocks.
+- **Live Demo:** [adclear-casestudy.vercel.app](https://adclear-casestudy.vercel.app) *(append `?room=your-name` for an isolated blank canvas, or use the top-right Switch Reviewer menu to test multi-user replies and edit permissions)*
 
 ---
 
