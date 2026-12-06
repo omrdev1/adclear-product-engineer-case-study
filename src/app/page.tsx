@@ -9,7 +9,7 @@ import { CommentsCanvas } from "../components/CommentsCanvas";
 import { ErrorFallback } from "../components/ErrorFallback";
 import { Loading } from "../components/Loading";
 
-const DEFAULT_ROOM_ID = "adclear:promo-review:alder-stone-isa-v1";
+const DEFAULT_ROOM_ID = "adclear:promo-review:meridian-edition-04";
 
 export default function Page() {
   const roomId = useReviewRoomId(DEFAULT_ROOM_ID);
