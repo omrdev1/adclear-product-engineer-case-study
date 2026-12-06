@@ -1,0 +1,33 @@
+{
+  "name": "adclear-image-commenting-canvas",
+  "description": "Interactive financial promotion image commenting canvas with pan, zoom, anchored Liveblocks threads, and inward edge flipping.",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@liveblocks/client": "^3.23.0",
+    "@liveblocks/node": "^3.23.0",
+    "@liveblocks/react": "^3.23.0",
+    "@liveblocks/react-ui": "^3.23.0",
+    "lucide-react": "^1.88.0",
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-error-boundary": "^4.0.13"
+  },
+  "devDependencies": {
+    "@types/node": "^20.4.10",
+    "@types/react": "^19.3.0",
+    "prettier": "^3.3.3",
+    "typescript": "^5.4.5",
+    "vitest": "^3.2.7"
+  }
+}
